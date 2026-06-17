@@ -3,7 +3,8 @@ import { Navbar, Nav, Container, Button } from 'react-bootstrap'
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom' // importamos useNavigate para navegación programática
 
-
+// importamos el logo
+import logo from '../assets/fprlogo.png'
 export default function MyNavbar() {
 
   // Funciones que cambian el estado
@@ -24,6 +25,7 @@ export default function MyNavbar() {
       <Container>
         <Navbar.Brand onClick={() => handleNavigate('/')}>
           <img
+            src={logo}
             alt="Logo"
             width="40"
             height="40"
