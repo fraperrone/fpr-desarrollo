@@ -7,7 +7,7 @@ export default function MainLayout() {
   return (
     <>
       <MyNavbar />
-      <main>
+      <main className="container pt-5">
         <Outlet />
       </main>
       <MyFooter />

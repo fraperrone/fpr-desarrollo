@@ -34,8 +34,8 @@ export default function MyNavbar() {
         <Navbar.Collapse id="basic-navbar-nav">
           <Nav className="ms-auto">
             <Nav.Link onClick={() => handleNavigate('/')}>Inicio</Nav.Link>
-
-
+            <Nav.Link onClick={() => handleNavigate('/proyectos')}>Proyectos</Nav.Link>
+            <Nav.Link onClick={() => handleNavigate('/contacto')}>Contacto</Nav.Link>
           </Nav>
         </Navbar.Collapse>
       </Container>
