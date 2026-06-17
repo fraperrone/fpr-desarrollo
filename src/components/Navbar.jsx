@@ -31,6 +31,7 @@ export default function MyNavbar() {
             height="40"
             className="d-inline-block align-top"
           />{' '}
+          FPR Desarrollo Web & Software
         </Navbar.Brand>
         <Navbar.Toggle aria-controls="basic-navbar-nav" />
         <Navbar.Collapse id="basic-navbar-nav">
